@@ -1,0 +1,1001 @@
+user_id,age,country,profession,ai_tool,usage_type,usage_frequency,session_time,satisfaction_score,date
+U20000,22,Canada,Data Analyst,Gemini,Professional,Daily,91,2,25-10-2024
+U20001,43,USA,Developer,Claude,Personal,Weekly,73,4,01-11-2024
+U20002,21,Canada,Data Analyst,Claude,Academic,Daily,114,2,19-03-2025
+U20003,37,India,Designer,ChatGPT,Professional,Monthly,26,5,09-04-2023
+U20004,41,USA,Designer,,Personal,Daily,47,9,29-05-2023
+U20005,57,India,Developer,Perplexity,Professional,Weekly,66,6,12-07-2023
+U20006,46,Germany,Developer,Perplexity,Academic,Daily,33,2,18-01-2025
+U20007,32,Canada,Student,,Academic,Monthly,81,6,29-04-2023
+U20008,41,Australia,Manager,ChatGPT,Academic,Weekly,85,9,05-11-2025
+U20009,26,Canada,Developer,Gemini,Academic,Monthly,101,1,15-03-2024
+U20010,47,UK,Student,,Academic,Weekly,103,6,18-03-2023
+U20011,43,India,Developer,Gemini,Personal,Daily,44,7,26-06-2023
+U20012,26,Australia,Designer,Perplexity,Academic,Weekly,77,4,07-06-2025
+U20013,57,Australia,Designer,Gemini,Academic,Weekly,93,1,06-05-2025
+U20014,56,India,Designer,Gemini,Professional,Daily,80,7,24-05-2023
+U20015,22,Canada,Data Analyst,Claude,Personal,Weekly,19,7,07-05-2024
+U20016,25,USA,Student,Gemini,Professional,Weekly,60,4,05-07-2023
+U20017,18,UK,Student,Perplexity,Personal,Daily,151,1,19-05-2025
+U20018,29,Germany,Designer,Claude,Personal,Monthly,103,,02-05-2023
+U20019,24,UK,Developer,Perplexity,Personal,Monthly,130,9,11-09-2023
+U20020,,Canada,Data Analyst,Gemini,Academic,Daily,25,7,14-05-2023
+U20021,23,USA,Data Analyst,Claude,Academic,Monthly,93,5,07-05-2023
+U20022,42,Australia,Designer,Perplexity,Personal,Monthly,60,7,23-03-2025
+U20023,18,USA,Student,,Academic,Monthly,97,6,12-04-2023
+U20024,52,Germany,Designer,ChatGPT,Academic,Daily,,1,28-03-2024
+U20025,27,Canada,Data Analyst,Perplexity,Personal,Daily,95,2,06-04-2023
+U20026,,Canada,Designer,Perplexity,Academic,Weekly,80,3,30-09-2023
+U20027,56,Australia,Manager,Claude,Personal,Daily,57,7,16-08-2024
+U20028,22,USA,Data Analyst,Gemini,Personal,Monthly,64,4,08-05-2025
+U20029,27,USA,Manager,Perplexity,Personal,Monthly,164,4,23-10-2023
+U20030,41,Australia,Student,ChatGPT,,Weekly,70,10,30-08-2023
+U20031,53,USA,Designer,Gemini,Professional,Monthly,141,3,23-09-2024
+U20032,21,India,Data Analyst,Perplexity,Personal,Monthly,190,,06-01-2024
+U20033,26,India,Manager,Claude,Professional,,150,2,31-07-2023
+U20034,37,Germany,Manager,Gemini,Professional,Weekly,18,1,20-01-2024
+U20035,19,Germany,Designer,Perplexity,Personal,Daily,64,10,01-02-2025
+U20036,18,India,Developer,ChatGPT,Personal,Monthly,142,10,19-07-2023
+U20037,34,India,,,,Monthly,86,7,09-05-2023
+U20038,49,India,Student,Gemini,Professional,Weekly,163,3,03-05-2023
+U20039,47,USA,Data Analyst,Claude,Professional,Monthly,6,10,26-02-2024
+U20040,46,Canada,Developer,ChatGPT,Professional,,173,1,13-10-2025
+U20041,25,Australia,Manager,Perplexity,Academic,Daily,90,8,24-12-2025
+U20042,41,Australia,Manager,ChatGPT,Personal,Weekly,145,3,25-05-2025
+U20043,28,,Student,ChatGPT,Professional,Daily,174,10,05-10-2024
+U20044,59,India,Data Analyst,ChatGPT,Personal,Daily,9,9,11-08-2025
+U20045,53,,Manager,Gemini,Professional,Monthly,97,9,17-07-2025
+U20046,18,Australia,Data Analyst,Perplexity,Professional,Monthly,72,3,10-01-2025
+U20047,25,India,Data Analyst,ChatGPT,Academic,Monthly,119,10,05-09-2024
+U20048,,India,Data Analyst,Gemini,Personal,Monthly,36,6,23-05-2024
+U20049,46,Canada,Designer,Claude,Personal,Monthly,53,3,04-01-2024
+U20050,50,India,Designer,Gemini,Personal,Daily,162,2,14-05-2024
+U20051,39,Australia,Developer,Perplexity,Professional,Weekly,47,7,17-06-2023
+U20052,54,USA,Developer,ChatGPT,Professional,Weekly,195,1,06-09-2024
+U20053,53,Germany,Student,Gemini,Academic,Weekly,54,1,11-12-2025
+U20054,51,USA,Manager,Gemini,Academic,Monthly,88,10,10-10-2025
+U20055,21,India,Designer,Perplexity,Personal,Daily,169,9,04-12-2024
+U20056,,India,Designer,Gemini,Professional,Daily,136,9,08-07-2025
+U20057,51,Canada,Developer,ChatGPT,Professional,Weekly,101,10,12-08-2024
+U20058,37,USA,Manager,Perplexity,Academic,Weekly,42,1,30-05-2023
+U20059,45,Australia,Designer,ChatGPT,Professional,Daily,,3,
+U20060,22,Canada,Manager,ChatGPT,Professional,,,3,14-11-2025
+U20061,37,USA,Manager,Gemini,Personal,Daily,,3,06-05-2025
+U20062,51,Germany,Manager,Claude,Professional,Monthly,78,,04-12-2023
+U20063,48,,,Perplexity,Professional,Daily,98,1,01-12-2024
+U20063,55,USA,Manager,Claude,Personal,Weekly,138,3,08-11-2023
+U20065,,Germany,Student,Perplexity,Professional,Daily,197,10,
+U20066,,USA,Designer,ChatGPT,Personal,Weekly,104,3,13-05-2025
+U20067,35,Canada,Manager,Gemini,Personal,Daily,78,6,22-03-2023
+U20068,49,Canada,Data Analyst,Claude,Professional,Monthly,171,9,08-06-2023
+U20069,,UK,Manager,Gemini,,Daily,44,7,04-10-2024
+U20070,37,Australia,Designer,Gemini,Professional,Daily,148,3,27-11-2024
+U20071,36,USA,,Claude,Academic,Daily,143,7,18-12-2024
+U20072,39,Australia,Manager,Gemini,Academic,Daily,139,9,14-10-2025
+U20073,21,Canada,Manager,Gemini,Personal,Weekly,,6,23-07-2025
+U20074,29,,Student,Perplexity,,Monthly,85,4,21-05-2023
+U20075,34,,Manager,Perplexity,Personal,Monthly,20,3,11-07-2023
+U20076,,Australia,Designer,ChatGPT,Professional,Monthly,172,10,06-07-2024
+U20077,47,Canada,Data Analyst,ChatGPT,Professional,Monthly,102,2,28-08-2025
+U20078,,India,Developer,Claude,Personal,Daily,179,8,14-05-2023
+U20079,27,Germany,Developer,ChatGPT,Academic,Daily,26,8,05-05-2023
+U20080,30,USA,Manager,Claude,Personal,Weekly,49,3,26-09-2024
+U20081,,,Data Analyst,ChatGPT,Personal,Monthly,105,4,01-07-2025
+U20082,32,India,Designer,Claude,Academic,Monthly,146,8,05-08-2024
+U20083,38,India,Manager,Perplexity,Professional,Daily,196,2,01-03-2025
+U20084,33,Australia,Designer,Gemini,Academic,Monthly,142,2,11-12-2024
+U20085,53,USA,Developer,Claude,Personal,Monthly,70,7,16-02-2023
+U20086,22,USA,Student,Claude,Academic,Monthly,77,6,03-08-2025
+U20087,26,UK,Designer,ChatGPT,Personal,Monthly,,1,28-12-2024
+U20088,44,USA,Student,Perplexity,Professional,Weekly,167,10,
+U20089,41,Canada,,ChatGPT,Personal,Daily,110,4,28-08-2023
+U20090,31,Canada,Developer,Perplexity,Professional,Monthly,120,10,08-10-2025
+U20091,57,India,Data Analyst,ChatGPT,Academic,Monthly,137,4,01-05-2023
+U20092,21,Canada,Data Analyst,Perplexity,Personal,Daily,171,6,22-03-2024
+U20093,47,UK,Manager,Gemini,Academic,Daily,168,9,11-08-2024
+U20094,30,Germany,Manager,Perplexity,Professional,,128,,22-09-2023
+U20095,30,Australia,Designer,Gemini,Professional,Monthly,80,1,22-05-2024
+U20096,33,,Designer,Gemini,Professional,Weekly,185,5,25-03-2025
+U20097,47,Canada,Designer,Claude,Academic,Monthly,28,4,11-03-2025
+U20098,26,India,Designer,Perplexity,Professional,Daily,186,6,13-10-2025
+U20099,56,USA,Manager,Claude,Professional,Weekly,192,3,15-06-2023
+U20100,24,UK,Designer,Claude,Personal,,141,7,07-12-2023
+U20101,39,Australia,Manager,Gemini,Personal,Monthly,42,5,08-07-2025
+U20102,45,Australia,Designer,Claude,Professional,,9,5,02-04-2025
+U20103,25,USA,Developer,Gemini,Professional,Daily,134,3,23-07-2024
+U20104,35,USA,Designer,ChatGPT,Personal,Weekly,96,10,08-10-2023
+U20105,23,USA,Designer,ChatGPT,Academic,Weekly,90,1,31-05-2025
+U20106,,USA,Manager,Perplexity,Personal,Monthly,42,1,24-07-2024
+U20107,59,UK,Manager,Perplexity,,Daily,198,7,30-04-2025
+U20108,59,USA,Manager,Claude,Academic,Weekly,35,7,04-01-2025
+U20109,47,India,Student,Gemini,Personal,Daily,153,8,18-02-2025
+U20110,44,Germany,,Claude,Academic,Monthly,187,,
+U20111,18,India,Manager,ChatGPT,Personal,Daily,45,7,06-11-2023
+U20112,40,India,Developer,ChatGPT,Academic,Monthly,134,9,19-06-2023
+U20113,52,Australia,Designer,Perplexity,Academic,Monthly,143,10,27-12-2023
+U20114,30,Germany,Data Analyst,Claude,Personal,Weekly,126,7,06-11-2023
+U20115,24,India,Data Analyst,Gemini,Academic,Monthly,96,5,20-04-2024
+U20116,58,Germany,Developer,ChatGPT,Personal,Monthly,174,8,22-04-2024
+U20117,52,India,,Claude,Personal,Daily,179,7,25-01-2023
+U20118,47,USA,Student,Perplexity,Personal,Monthly,118,5,20-09-2025
+U20119,,Australia,Developer,Perplexity,Academic,Daily,19,2,09-01-2024
+U20120,35,USA,Developer,ChatGPT,Professional,Weekly,45,7,
+U20121,23,Germany,Designer,,Academic,Monthly,171,5,31-07-2024
+U20122,33,Australia,Developer,Gemini,Professional,Monthly,46,,09-01-2023
+U20123,30,Germany,Developer,Gemini,Academic,Monthly,63,6,26-10-2023
+U20124,,Australia,Designer,Claude,,Daily,178,3,08-05-2025
+U20125,58,USA,Data Analyst,Claude,Professional,Monthly,102,10,30-12-2025
+U20126,46,Australia,,Claude,Professional,Monthly,123,1,26-01-2025
+U20127,55,Germany,Student,Gemini,,Monthly,132,10,14-10-2024
+U20128,27,USA,Designer,Claude,Personal,Daily,139,9,15-09-2023
+U20129,41,Australia,Designer,ChatGPT,Personal,Daily,,6,21-11-2025
+U20130,39,India,Designer,Perplexity,Professional,Weekly,196,9,21-04-2023
+U20131,22,Australia,Developer,ChatGPT,Professional,Monthly,98,8,24-07-2025
+U20132,45,India,Developer,Gemini,Academic,Weekly,164,8,14-03-2025
+U20133,30,India,Data Analyst,Perplexity,Personal,Weekly,91,4,26-03-2025
+U20134,59,India,Manager,Gemini,Academic,Daily,154,3,28-03-2025
+U20135,29,India,Student,Gemini,Professional,Weekly,50,4,18-03-2025
+U20136,24,Germany,Developer,Perplexity,Personal,Weekly,92,6,01-08-2023
+U20137,51,Canada,Designer,Perplexity,Professional,Daily,24,4,13-09-2025
+U20138,39,Germany,Developer,Claude,Professional,Monthly,150,,31-03-2025
+U20139,39,Germany,Manager,Claude,Professional,Monthly,135,4,08-05-2023
+U20140,48,Australia,Student,Perplexity,Academic,Monthly,110,2,26-01-2024
+U20141,46,Germany,Manager,Claude,Personal,Monthly,41,,18-05-2023
+U20142,30,Australia,Developer,ChatGPT,Professional,Monthly,42,10,03-03-2024
+U20143,30,Germany,Data Analyst,Perplexity,Academic,Weekly,34,7,21-06-2025
+U20144,,USA,Student,ChatGPT,Academic,Monthly,118,2,29-11-2023
+U20145,25,Canada,Student,Claude,Academic,,82,10,14-08-2023
+U20146,39,India,Manager,Claude,Personal,Weekly,180,6,27-11-2024
+U20147,59,India,Student,Gemini,Personal,Weekly,94,2,18-04-2023
+U20148,56,UK,Designer,ChatGPT,Professional,Monthly,52,1,29-07-2023
+U20149,33,UK,Developer,Claude,,Weekly,149,1,01-01-2023
+U20150,36,Australia,Manager,Perplexity,Academic,Weekly,140,3,06-11-2023
+U20151,,Australia,Developer,ChatGPT,Academic,Monthly,14,5,27-07-2023
+U20152,34,Canada,Student,ChatGPT,Personal,Daily,11,3,14-01-2025
+U20153,23,Australia,Developer,Claude,Professional,Weekly,198,3,22-02-2023
+U20154,53,USA,Manager,Perplexity,Personal,Weekly,42,1,25-05-2023
+U20155,31,USA,Manager,Gemini,Personal,Daily,92,5,01-03-2024
+U20156,50,USA,Developer,Perplexity,Personal,Weekly,99,10,09-02-2025
+U20157,41,Australia,Designer,,Professional,Daily,104,1,
+U20158,49,UK,Manager,ChatGPT,Professional,Daily,88,9,31-05-2024
+U20159,,Canada,Data Analyst,ChatGPT,Professional,Monthly,134,9,12-12-2024
+U20160,58,Germany,Manager,Perplexity,Professional,Daily,196,8,15-01-2025
+U20161,45,Canada,Student,Gemini,Personal,Monthly,8,9,29-08-2025
+U20162,32,Canada,Student,ChatGPT,Professional,,27,,09-09-2023
+U20163,59,India,Student,Gemini,Academic,Monthly,41,7,25-08-2023
+U20164,,Canada,Developer,ChatGPT,Academic,Weekly,33,1,26-09-2025
+U20165,52,India,Developer,Perplexity,Academic,Monthly,181,7,12-08-2025
+U20166,49,Germany,Student,Claude,,Monthly,199,3,10-09-2025
+U20167,56,India,Manager,ChatGPT,Professional,Daily,50,3,17-09-2025
+U20168,36,Australia,,Claude,Academic,Daily,47,2,30-09-2024
+U20169,27,India,,ChatGPT,Personal,Daily,155,10,25-06-2023
+U20170,27,Australia,Developer,Perplexity,,Monthly,111,8,23-10-2023
+U20171,31,India,Data Analyst,ChatGPT,Personal,Monthly,36,2,29-07-2023
+U20172,39,India,Developer,Perplexity,Professional,Daily,,10,02-12-2024
+U20173,19,Australia,Data Analyst,ChatGPT,Professional,Daily,93,10,26-06-2024
+U20174,49,Canada,Data Analyst,Gemini,Professional,Daily,152,7,07-09-2025
+U20175,32,UK,Designer,,Professional,Weekly,191,5,27-11-2023
+U20176,34,UK,Designer,Perplexity,Personal,Weekly,169,1,23-11-2025
+U20177,43,USA,Student,Claude,,Monthly,23,1,17-02-2023
+U20178,51,,Developer,Claude,Professional,Daily,141,9,25-02-2024
+U20179,39,USA,Manager,Gemini,Professional,Daily,7,1,17-12-2025
+U20180,37,UK,Manager,Perplexity,Personal,,6,3,10-01-2025
+U20181,36,USA,Developer,ChatGPT,Professional,Weekly,159,,28-10-2023
+U20182,18,Germany,,ChatGPT,Academic,Daily,56,2,25-02-2023
+U20183,31,UK,Developer,Claude,Personal,,44,2,17-12-2025
+U20184,28,India,Student,Perplexity,Personal,Monthly,63,6,02-09-2024
+U20185,45,Australia,Manager,Perplexity,Professional,,28,1,06-07-2023
+U20186,46,UK,Developer,ChatGPT,Personal,Daily,103,5,18-06-2024
+U20187,26,USA,Designer,ChatGPT,Professional,Daily,120,1,27-11-2025
+U20188,51,India,Data Analyst,Claude,Professional,Monthly,122,5,21-01-2025
+U20189,54,UK,Student,Perplexity,Personal,Daily,169,6,09-12-2023
+U20190,43,India,Designer,Claude,Professional,Weekly,49,9,29-12-2024
+U20191,46,Australia,Data Analyst,,Professional,Monthly,78,10,01-04-2024
+U20192,25,India,Designer,Claude,Professional,Daily,166,7,26-12-2025
+U20193,33,USA,Developer,Claude,Personal,Monthly,11,9,26-10-2025
+U20194,18,Germany,Designer,Claude,Personal,Monthly,141,1,06-11-2024
+U20195,36,UK,Designer,Perplexity,Academic,Monthly,84,4,01-04-2024
+U20196,57,UK,Data Analyst,Claude,Personal,,,6,04-02-2024
+U20197,18,USA,Student,Perplexity,Academic,,90,2,05-05-2024
+U20198,27,Canada,Manager,Perplexity,Professional,Daily,81,4,31-03-2025
+U20199,52,UK,Manager,Perplexity,Professional,Daily,59,2,09-04-2024
+U20200,23,USA,Developer,Claude,,Weekly,39,9,14-02-2024
+U20201,39,Australia,Designer,Gemini,,Monthly,118,4,26-11-2025
+U20202,34,Canada,Student,ChatGPT,Professional,Monthly,180,8,06-10-2025
+U20203,59,Australia,Developer,Gemini,Personal,Daily,127,4,29-12-2024
+U20204,29,Australia,Student,Perplexity,Academic,Daily,74,1,01-03-2023
+U20205,50,India,Student,Perplexity,Academic,Monthly,112,2,27-02-2023
+U20206,58,Australia,Designer,Gemini,Academic,Monthly,61,,26-07-2024
+U20207,54,Canada,Developer,Gemini,Personal,Daily,101,4,25-08-2025
+U20208,23,,Manager,Perplexity,Academic,Monthly,99,6,14-06-2024
+U20209,46,,Manager,Perplexity,Professional,,106,8,01-02-2024
+U20210,47,India,Developer,ChatGPT,Personal,Daily,154,5,06-12-2024
+U20211,49,Canada,Developer,Gemini,Personal,Daily,129,7,04-07-2025
+U20212,25,,Manager,ChatGPT,Academic,Weekly,,8,16-12-2024
+U20213,46,USA,Manager,Gemini,Personal,Weekly,109,5,16-01-2025
+U20214,32,Canada,Student,Perplexity,Professional,Monthly,46,3,14-06-2023
+U20215,31,USA,Student,ChatGPT,Professional,Weekly,119,1,27-03-2024
+U20216,37,India,Designer,Claude,Academic,Monthly,89,8,29-07-2023
+U20217,59,Australia,Designer,Perplexity,Academic,Daily,153,9,09-04-2024
+U20218,31,Australia,Developer,Claude,Academic,Weekly,117,4,
+U20219,42,India,Manager,Gemini,Academic,Daily,182,3,07-02-2024
+U20220,21,,Manager,Claude,Personal,Monthly,108,3,22-11-2024
+U20221,25,Australia,Data Analyst,Perplexity,Professional,Daily,85,9,23-02-2024
+U20222,50,Germany,Student,Gemini,Professional,Daily,85,10,15-09-2025
+U20223,51,UK,Developer,Claude,Personal,Daily,53,9,04-01-2023
+U20224,29,Germany,,ChatGPT,Academic,Weekly,159,5,08-09-2025
+U20225,45,UK,Data Analyst,Gemini,Professional,Monthly,28,7,05-12-2024
+U20226,22,India,Student,ChatGPT,Professional,Monthly,187,6,
+U20227,56,UK,Manager,ChatGPT,Professional,Daily,81,9,03-09-2023
+U20228,49,Australia,Data Analyst,,Academic,Daily,109,6,06-03-2025
+U20229,48,Australia,Data Analyst,Perplexity,Personal,Daily,7,6,13-02-2024
+U20230,32,India,Manager,Gemini,Academic,Daily,197,8,06-09-2025
+U20231,30,Germany,Student,Perplexity,Personal,Daily,137,8,01-01-2024
+U20232,34,Germany,Data Analyst,Claude,Personal,Monthly,144,6,07-06-2025
+U20233,44,India,Student,ChatGPT,Academic,Weekly,93,5,11-11-2024
+U20234,50,UK,,Perplexity,,,63,2,27-06-2023
+U20235,51,USA,Student,Perplexity,Personal,Weekly,,3,21-03-2025
+U20236,26,UK,Manager,ChatGPT,Personal,Weekly,191,1,06-08-2025
+U20237,48,Australia,,Gemini,Personal,Weekly,46,8,02-04-2025
+U20238,51,Canada,Data Analyst,Claude,,Weekly,173,3,23-06-2023
+U20239,33,India,Student,Perplexity,Professional,Weekly,68,7,22-11-2023
+U20240,40,Australia,Manager,Gemini,Academic,Daily,51,3,15-12-2023
+U20241,52,USA,Developer,Gemini,Personal,Monthly,22,4,18-09-2023
+U20242,30,India,Student,Claude,Academic,Weekly,141,1,26-02-2023
+U20243,22,Germany,Manager,ChatGPT,Professional,Monthly,39,1,06-11-2023
+U20244,38,Germany,Developer,ChatGPT,Professional,Weekly,184,9,11-08-2025
+U20245,36,India,Designer,Perplexity,Personal,Monthly,34,10,27-10-2023
+U20246,39,Germany,Manager,,Personal,Monthly,73,3,29-08-2025
+U20247,40,India,,Gemini,Academic,Monthly,86,2,18-12-2024
+U20248,36,Australia,Data Analyst,,Personal,Daily,168,5,16-11-2023
+U20249,23,,Student,Claude,Personal,Monthly,160,8,
+U20250,57,Canada,Data Analyst,ChatGPT,Professional,Weekly,44,10,13-02-2023
+U20251,,USA,Designer,ChatGPT,Academic,Daily,125,7,30-01-2023
+U20252,23,,,ChatGPT,Academic,Daily,,4,30-07-2023
+U20253,24,Germany,Designer,Gemini,Academic,Weekly,81,7,14-12-2025
+U20254,49,Canada,Data Analyst,ChatGPT,Academic,Monthly,16,3,13-10-2023
+U20255,47,UK,Data Analyst,,Professional,Monthly,21,4,
+U20256,34,India,Data Analyst,ChatGPT,Academic,Daily,184,5,03-02-2024
+U20257,22,USA,Manager,Claude,Professional,Daily,96,7,08-03-2024
+U20258,56,India,Data Analyst,Claude,Professional,Weekly,21,2,27-02-2023
+U20259,31,Australia,Student,ChatGPT,Professional,Weekly,138,10,30-05-2024
+U20260,20,India,Developer,Gemini,Academic,Monthly,135,9,11-03-2024
+U20261,,UK,Designer,Claude,Academic,Daily,178,1,22-08-2024
+U20262,42,Canada,Student,Gemini,Academic,Monthly,197,9,23-10-2025
+U20263,45,USA,Developer,Gemini,Professional,Daily,95,6,07-05-2024
+U20264,34,UK,Designer,Gemini,Academic,Weekly,57,4,29-10-2024
+U20265,23,India,Manager,Perplexity,Professional,Monthly,,5,15-06-2024
+U20266,58,USA,Student,Claude,Personal,Monthly,109,,08-05-2025
+U20267,47,Australia,Student,Claude,Professional,Weekly,77,3,
+U20268,27,Germany,Data Analyst,Gemini,Personal,Daily,171,6,05-05-2023
+U20269,57,Australia,Data Analyst,Perplexity,Academic,Weekly,63,10,25-12-2024
+U20270,32,USA,Designer,Perplexity,Academic,Monthly,16,10,27-07-2025
+U20271,24,Australia,Designer,ChatGPT,Professional,Monthly,63,7,24-11-2025
+U20272,20,Canada,Designer,Perplexity,Academic,Daily,150,,11-05-2025
+U20273,55,India,Designer,Claude,Professional,Monthly,159,10,24-10-2025
+U20274,40,,Developer,Perplexity,,Daily,186,4,25-09-2023
+U20275,27,UK,Manager,ChatGPT,Professional,,20,10,25-12-2025
+U20276,53,Australia,Data Analyst,Perplexity,Academic,Daily,165,1,07-11-2023
+U20277,33,Australia,Designer,Gemini,Academic,Weekly,68,2,08-12-2025
+U20278,38,Canada,Student,Claude,Personal,Daily,67,9,11-11-2025
+U20279,50,Australia,Designer,Claude,Academic,Weekly,20,6,08-02-2023
+U20280,53,USA,Designer,Perplexity,Professional,Monthly,43,,20-06-2025
+U20281,39,Germany,Manager,Gemini,Personal,Weekly,145,3,
+U20282,24,Canada,Manager,Claude,Academic,Monthly,76,6,09-01-2023
+U20283,38,India,Student,Perplexity,Academic,Monthly,114,3,03-11-2023
+U20284,18,Germany,Student,Perplexity,Professional,Monthly,129,2,19-12-2023
+U20285,38,Australia,Developer,Gemini,Personal,Daily,84,10,17-10-2023
+U20286,51,India,Data Analyst,ChatGPT,Academic,Monthly,13,7,27-08-2025
+U20287,39,Australia,Developer,ChatGPT,Academic,Weekly,53,5,04-09-2023
+U20288,20,Germany,Developer,Perplexity,Professional,Daily,147,1,07-05-2023
+U20289,29,Australia,Data Analyst,Gemini,Academic,Weekly,175,9,29-10-2024
+U20290,29,Canada,Developer,Gemini,Professional,Monthly,197,5,27-11-2025
+U20291,,Germany,Designer,Perplexity,Professional,Daily,,8,22-12-2025
+U20292,26,Canada,Developer,Gemini,Personal,,142,4,15-09-2025
+U20,25,Australia,,ChatGPT,Personal,Monthly,73,3,06-08-2023
+U20294,25,India,Developer,Claude,Professional,Daily,26,8,27-04-2023
+U20295,39,India,Student,Gemini,Personal,Daily,101,4,23-05-2024
+U20296,37,Australia,Student,Perplexity,Academic,Weekly,109,9,27-01-2024
+U20297,57,UK,Student,ChatGPT,Academic,Weekly,198,8,21-07-2024
+U20298,40,Australia,Manager,Claude,Personal,Weekly,153,3,28-03-2023
+U20299,53,Australia,Developer,Claude,Professional,Weekly,,10,20-07-2023
+U20300,35,Canada,Data Analyst,Claude,Personal,Weekly,67,6,05-11-2025
+U20301,51,UK,Developer,Perplexity,Personal,Weekly,49,6,15-07-2025
+U20302,26,UK,Developer,Perplexity,Personal,Weekly,18,1,27-02-2023
+U20303,33,Germany,Developer,Gemini,Personal,Monthly,43,6,10-05-2023
+U20304,28,USA,Student,Gemini,Personal,Monthly,101,,26-06-2025
+,36,Germany,Student,ChatGPT,Professional,Monthly,59,9,28-10-2024
+U20306,,USA,Data Analyst,Claude,Professional,Daily,59,8,01-11-2025
+U20307,35,,Developer,Claude,Personal,Weekly,,1,14-11-2025
+U20308,44,UK,,Claude,Professional,Daily,85,4,13-02-2024
+U20309,57,India,Student,Gemini,Professional,Daily,114,2,21-07-2024
+U20310,18,India,Designer,Claude,Academic,Monthly,,7,15-07-2025
+U20311,26,UK,Developer,Gemini,Academic,Monthly,19,10,
+U20312,,India,Student,Claude,Personal,Daily,198,6,28-12-2025
+U20313,42,Germany,Developer,Claude,Academic,Weekly,145,9,06-09-2025
+U20314,30,Canada,Designer,ChatGPT,Academic,Monthly,75,5,
+U20315,52,UK,Developer,Perplexity,Academic,Daily,60,9,22-05-2024
+U20316,21,UK,Student,ChatGPT,Academic,Monthly,177,7,07-12-2025
+U20317,50,Germany,Data Analyst,ChatGPT,Academic,Monthly,19,5,15-06-2024
+U20318,44,Australia,Manager,Gemini,Professional,Weekly,92,7,19-02-2024
+,35,Germany,Manager,Perplexity,Professional,Weekly,175,7,05-07-2025
+U20320,29,Australia,Developer,Perplexity,Academic,Monthly,17,3,08-10-2023
+U20321,19,USA,Designer,Claude,Professional,Daily,104,9,03-05-2025
+,55,Canada,Student,Claude,Personal,Weekly,28,2,07-09-2023
+U20323,55,India,Manager,Claude,Professional,Daily,21,5,14-03-2025
+U20324,27,USA,Designer,,Personal,Daily,182,7,24-06-2025
+U20325,45,USA,Designer,Claude,Professional,Monthly,,7,09-10-2024
+U20326,37,Germany,Data Analyst,Perplexity,Personal,Monthly,88,6,29-05-2023
+U20327,38,Germany,Developer,Perplexity,Academic,Weekly,40,,07-05-2024
+U20328,20,Germany,Developer,Gemini,Personal,Daily,114,8,27-05-2025
+U20329,26,Canada,Student,Perplexity,Academic,Daily,,,30-05-2023
+U20330,38,India,Designer,ChatGPT,Professional,Daily,153,3,11-03-2024
+U20331,28,India,Manager,ChatGPT,Professional,Weekly,70,6,12-09-2024
+U20332,50,Canada,Student,,Academic,Weekly,76,9,08-09-2023
+,20,Germany,Student,Perplexity,Academic,Daily,129,7,13-11-2023
+U20334,40,USA,Student,Perplexity,Academic,Daily,34,4,19-01-2025
+U20335,21,USA,Manager,Gemini,Academic,Monthly,164,8,20-10-2023
+U20336,59,UK,Student,ChatGPT,Personal,Daily,21,10,02-06-2024
+,46,USA,Data Analyst,Perplexity,Academic,Monthly,99,1,09-10-2023
+U20338,33,,Manager,ChatGPT,Academic,Daily,53,10,15-08-2025
+U20339,56,,Designer,ChatGPT,Professional,Daily,56,2,25-03-2024
+U20340,27,UK,Manager,Perplexity,Academic,Weekly,119,9,12-07-2023
+,59,UK,,Claude,Academic,Monthly,122,10,26-03-2025
+U20342,59,,Developer,Gemini,Academic,Daily,179,8,24-09-2025
+U20343,54,Canada,Designer,Claude,Professional,Daily,,1,30-11-2023
+U20344,58,Germany,Designer,Perplexity,Professional,Daily,32,1,03-04-2024
+U20345,30,Australia,Developer,Claude,Academic,Daily,93,2,27-11-2023
+U20346,52,Germany,Student,ChatGPT,Academic,Weekly,37,9,
+U20347,54,USA,Manager,ChatGPT,Academic,Monthly,154,4,21-11-2025
+U20348,40,Germany,Manager,Perplexity,Personal,Monthly,193,2,07-04-2025
+U20349,23,India,Data Analyst,Claude,Professional,Weekly,189,8,25-11-2024
+U20350,33,Australia,Student,Perplexity,Academic,Daily,146,6,12-05-2025
+U20351,21,USA,Developer,Perplexity,Personal,Monthly,168,4,05-02-2024
+U20352,55,USA,Student,Perplexity,Personal,Monthly,33,2,31-12-2024
+U20353,40,UK,Student,ChatGPT,Academic,Daily,182,,14-10-2024
+U20354,32,Canada,Data Analyst,ChatGPT,Academic,Monthly,7,10,08-07-2023
+U20355,54,USA,Designer,Gemini,Personal,Daily,126,4,19-01-2025
+U20356,37,India,Data Analyst,Perplexity,Personal,Monthly,170,8,09-02-2023
+U20357,55,USA,Designer,Claude,Academic,Daily,65,10,23-11-2024
+U20358,41,UK,Designer,ChatGPT,Academic,Weekly,161,2,28-07-2025
+U20359,,Canada,Developer,ChatGPT,,Monthly,20,10,21-06-2025
+U20360,42,India,,Claude,Personal,Monthly,29,7,07-02-2023
+U20361,29,India,Manager,Gemini,Academic,Daily,184,8,26-02-2025
+U20362,44,Australia,Student,Gemini,Professional,Monthly,145,2,09-11-2024
+U20363,52,Canada,Manager,Perplexity,Professional,Daily,96,4,25-11-2025
+U20364,34,USA,Designer,ChatGPT,Personal,Monthly,74,1,28-08-2024
+U20365,59,India,Data Analyst,Claude,Personal,Daily,14,1,15-11-2025
+U20366,37,USA,Data Analyst,Claude,Academic,Monthly,151,5,
+U20367,52,India,Data Analyst,Gemini,Personal,Weekly,80,3,20-08-2023
+U20368,28,,Student,Perplexity,,Weekly,89,3,13-04-2024
+U20369,22,UK,Designer,Claude,Personal,Weekly,144,2,03-08-2023
+U20370,21,UK,Developer,ChatGPT,Academic,Monthly,134,3,22-06-2023
+U20371,22,UK,Developer,Gemini,Academic,Monthly,49,4,27-06-2024
+U20372,58,Germany,Data Analyst,Gemini,Personal,Daily,,9,10-07-2024
+U20373,25,Germany,Manager,ChatGPT,Personal,Weekly,83,10,23-03-2023
+U20374,20,Canada,Data Analyst,Perplexity,Personal,Daily,182,10,07-01-2024
+U20375,57,Germany,Manager,Perplexity,Personal,Weekly,169,8,07-07-2024
+U20376,28,Australia,Student,Gemini,Personal,Daily,79,9,23-09-2023
+U20377,26,UK,Developer,Gemini,Personal,Weekly,22,8,14-05-2025
+U20378,47,India,Student,Claude,Academic,Daily,11,4,13-06-2024
+U20379,22,Canada,Manager,Claude,Personal,Monthly,120,2,11-04-2025
+U20380,18,USA,Data Analyst,Claude,Professional,Weekly,191,4,02-11-2023
+U20381,41,India,Designer,Gemini,Academic,Weekly,82,10,20-11-2025
+U20382,38,USA,Designer,Claude,Academic,Daily,73,10,09-10-2025
+U20383,47,Australia,Developer,Gemini,Personal,Daily,198,7,31-10-2024
+U20384,49,USA,Designer,Claude,,Monthly,78,6,03-07-2023
+U20385,40,Australia,Student,Gemini,Academic,Monthly,36,6,25-07-2024
+U20386,48,USA,Designer,Perplexity,Personal,Daily,83,1,28-04-2023
+U20387,18,Germany,Data Analyst,Perplexity,Academic,Weekly,66,10,11-01-2024
+U20388,52,India,Designer,Gemini,Personal,Monthly,90,7,21-05-2025
+U20389,38,Germany,Developer,ChatGPT,Personal,Monthly,128,2,29-05-2023
+U20390,33,Canada,Student,ChatGPT,Personal,Weekly,25,5,04-07-2024
+U20391,38,Canada,Data Analyst,Claude,Professional,Monthly,25,8,04-02-2023
+U20392,35,USA,Designer,ChatGPT,Professional,Weekly,9,4,01-07-2023
+U20393,28,UK,Student,Gemini,Academic,Weekly,142,6,17-06-2024
+U20394,18,Canada,Developer,Claude,Personal,Weekly,175,5,21-06-2023
+U20395,18,USA,Manager,Perplexity,Academic,Weekly,131,1,31-03-2024
+U20396,,Canada,Manager,Gemini,Academic,Daily,78,5,17-05-2023
+U20397,53,Australia,Developer,ChatGPT,,Weekly,103,10,25-06-2024
+U20398,46,India,Developer,Gemini,Professional,Daily,116,7,07-09-2023
+U20399,59,UK,Manager,Gemini,Personal,Monthly,128,5,18-07-2025
+U20400,53,Canada,Data Analyst,,Academic,Daily,164,1,24-01-2023
+U20401,39,UK,Data Analyst,Gemini,,Weekly,127,8,25-11-2024
+U20402,56,Canada,Student,Claude,Professional,Daily,51,8,05-05-2025
+U20403,,UK,Student,Claude,Professional,Daily,103,4,02-07-2024
+U20404,40,India,Student,ChatGPT,Academic,,156,3,22-09-2023
+U20405,41,Germany,Data Analyst,Gemini,Personal,Daily,30,9,30-03-2023
+U20406,46,Canada,Data Analyst,Gemini,,,100,10,15-12-2025
+U20407,29,Germany,Manager,ChatGPT,Professional,Weekly,66,3,03-05-2024
+U20408,29,India,Manager,ChatGPT,Personal,Monthly,37,3,13-08-2023
+U20409,40,UK,Data Analyst,Gemini,Professional,Daily,,10,27-11-2023
+U20410,46,India,Designer,Claude,Professional,Weekly,22,8,20-06-2024
+,54,Australia,Student,Perplexity,Academic,,197,9,14-04-2023
+U20412,20,Australia,Designer,Gemini,Professional,Weekly,196,10,06-01-2024
+U20413,47,UK,Data Analyst,Perplexity,Academic,Monthly,65,8,18-02-2024
+U20414,57,Canada,Data Analyst,Gemini,Professional,Monthly,65,2,30-09-2024
+U20415,59,Australia,Student,Gemini,Personal,Weekly,40,6,16-09-2024
+U20416,26,India,Designer,Perplexity,Academic,Weekly,137,6,23-12-2025
+U20417,56,Canada,,Perplexity,Personal,Weekly,124,8,26-02-2024
+,44,India,Designer,ChatGPT,Professional,Daily,183,3,16-08-2024
+U20419,35,USA,Manager,Gemini,Personal,Monthly,183,3,
+U20420,34,Australia,Designer,Gemini,Academic,Daily,35,,21-10-2025
+U20421,25,,Student,Perplexity,Personal,Monthly,124,,31-12-2023
+U20422,22,Australia,Student,ChatGPT,Professional,Daily,168,5,
+U20423,,Canada,Developer,Perplexity,Professional,Daily,131,3,11-12-2024
+U20424,41,UK,Manager,Gemini,Professional,Daily,81,8,07-02-2023
+,46,,Developer,Perplexity,Professional,Daily,109,10,27-05-2024
+U20426,54,USA,Data Analyst,Perplexity,Academic,Weekly,5,10,17-03-2023
+U20427,49,India,Data Analyst,Claude,Professional,Weekly,60,5,01-02-2023
+U20428,,UK,Data Analyst,ChatGPT,,Weekly,173,10,07-02-2023
+U20429,39,Australia,,ChatGPT,Professional,Monthly,128,10,01-11-2025
+U20430,18,USA,Data Analyst,Gemini,Personal,Daily,193,3,24-01-2024
+U20431,46,Canada,,Gemini,Professional,Monthly,39,3,19-11-2025
+U20432,25,Australia,Developer,Claude,Professional,Weekly,101,5,30-08-2025
+U20433,,Germany,,,Personal,Daily,87,7,18-05-2024
+U20434,23,Canada,Student,Gemini,Professional,Monthly,33,1,04-07-2025
+U20435,30,UK,Student,,Personal,Weekly,141,10,06-08-2023
+U20436,19,India,Designer,Perplexity,Personal,Monthly,77,9,04-06-2025
+U20437,39,UK,Data Analyst,Gemini,Academic,Monthly,117,2,10-10-2025
+U20438,43,USA,Designer,Claude,Academic,Weekly,9,7,16-03-2025
+U20439,43,Germany,Student,Perplexity,Professional,Daily,24,5,03-11-2025
+U20440,,Canada,Developer,ChatGPT,Academic,Weekly,7,1,22-09-2024
+U20441,56,Australia,Developer,Claude,Academic,Daily,126,3,16-03-2024
+U20442,55,India,Manager,Gemini,Personal,Daily,,9,15-04-2024
+U20443,43,USA,Student,ChatGPT,Personal,Monthly,131,10,02-12-2024
+U20444,22,UK,Developer,ChatGPT,Personal,Monthly,61,4,11-02-2024
+U20445,47,USA,Manager,Perplexity,Professional,Monthly,137,8,14-10-2023
+U20446,40,India,Data Analyst,Perplexity,Professional,Monthly,17,3,08-04-2025
+U20447,50,Canada,Designer,Claude,Personal,Weekly,172,8,12-12-2024
+U20448,40,USA,Data Analyst,,Academic,Daily,14,3,22-04-2023
+U20449,52,Germany,Designer,Claude,Academic,Daily,188,9,23-09-2023
+U20450,28,UK,Developer,Perplexity,Professional,Daily,137,10,30-01-2023
+U20451,31,Australia,Manager,Gemini,Personal,Daily,61,9,25-05-2023
+U20452,53,Australia,Data Analyst,Gemini,Professional,Daily,95,3,07-06-2024
+U20453,51,UK,Data Analyst,Claude,Professional,Monthly,171,6,01-06-2025
+U20454,56,Canada,Developer,ChatGPT,Personal,Weekly,127,5,01-12-2023
+U20455,57,UK,Manager,Gemini,Personal,Daily,91,6,24-04-2023
+U20456,34,Canada,Designer,,Professional,Daily,181,9,23-06-2023
+U20457,22,UK,,Claude,Academic,Monthly,94,8,19-02-2025
+U20458,,USA,Student,Perplexity,Personal,Weekly,113,4,02-11-2025
+U20459,18,UK,Data Analyst,Gemini,Academic,Weekly,12,10,31-07-2024
+U20460,36,UK,Developer,Gemini,Personal,Monthly,43,8,11-05-2024
+U20461,27,India,Developer,Gemini,Personal,Weekly,91,4,23-08-2024
+U20462,24,Germany,Developer,Perplexity,Academic,Weekly,96,3,03-04-2023
+U20463,35,USA,Student,Gemini,Personal,Weekly,20,,29-07-2025
+U20464,20,UK,Manager,ChatGPT,Personal,,115,5,15-01-2024
+U20465,32,Germany,Data Analyst,Claude,Personal,Weekly,30,4,19-11-2023
+U20466,20,USA,Data Analyst,Claude,Personal,Monthly,29,6,04-07-2024
+U20467,49,USA,Student,Claude,Academic,Weekly,42,8,02-07-2025
+,26,India,Student,ChatGPT,Academic,Monthly,88,6,08-01-2023
+U20469,31,Canada,,Claude,Personal,Weekly,141,9,23-06-2024
+U20470,46,USA,Manager,Gemini,Academic,Weekly,110,1,15-01-2025
+U20471,,Germany,Student,Gemini,Personal,Monthly,191,1,04-11-2024
+U20472,44,India,Manager,ChatGPT,Professional,,124,9,24-10-2024
+U20473,57,,,Perplexity,Academic,Monthly,132,6,15-05-2024
+U20474,36,,Data Analyst,ChatGPT,Personal,Monthly,146,3,12-03-2023
+U20475,38,Germany,Data Analyst,ChatGPT,Personal,Weekly,10,10,25-09-2024
+U20476,41,Germany,Designer,Gemini,,Weekly,,7,22-03-2024
+U20477,46,Australia,Developer,Claude,Academic,Daily,173,5,31-12-2024
+U20478,46,Australia,Student,Perplexity,Personal,Monthly,184,1,10-01-2024
+U20479,33,Australia,Developer,Perplexity,,Weekly,41,2,03-01-2023
+U20480,51,USA,Student,Gemini,Professional,Weekly,191,8,17-11-2024
+U20481,18,UK,Designer,Claude,Personal,Weekly,104,2,20-02-2025
+U20482,19,Australia,Designer,ChatGPT,Academic,Weekly,43,5,21-06-2023
+U20483,42,Australia,Designer,ChatGPT,Professional,Monthly,92,1,30-08-2025
+U20484,57,Germany,Manager,Perplexity,Academic,Daily,73,,25-07-2024
+U20485,54,Australia,Designer,Gemini,Academic,Monthly,135,3,26-10-2025
+U20486,40,India,Student,ChatGPT,Personal,Daily,150,4,16-02-2024
+U20487,19,,Designer,ChatGPT,Academic,Weekly,120,4,23-05-2024
+U20488,38,USA,Manager,Claude,Academic,,79,5,30-10-2025
+U20489,26,USA,Manager,Gemini,Professional,Daily,,1,11-01-2023
+U20490,41,,Designer,Perplexity,Academic,Daily,187,2,06-07-2023
+U20491,45,India,Developer,Gemini,Academic,Monthly,187,6,25-06-2024
+U20492,53,USA,Developer,Gemini,Academic,Monthly,166,6,03-07-2023
+U20493,32,UK,Designer,Claude,Personal,Weekly,144,2,22-10-2023
+U20494,40,Canada,Student,Claude,Personal,Monthly,153,7,29-03-2025
+U20495,43,USA,Data Analyst,Claude,Academic,Weekly,24,4,27-03-2023
+U20496,43,,Designer,Claude,Professional,Daily,107,9,17-03-2025
+U20497,48,India,Developer,Gemini,Academic,Daily,152,10,16-02-2023
+U20498,30,India,Data Analyst,ChatGPT,Personal,Weekly,61,9,05-09-2024
+U20499,41,Australia,Developer,Claude,Personal,Weekly,177,7,15-09-2024
+U20500,56,UK,Developer,ChatGPT,Personal,Daily,35,1,21-04-2024
+U20501,42,Germany,,Perplexity,Professional,Monthly,135,9,23-06-2023
+U20502,40,India,Student,ChatGPT,Personal,,27,6,19-12-2025
+U20503,45,UK,Developer,Gemini,Professional,Weekly,51,4,14-11-2023
+U20504,20,UK,Student,Claude,Professional,,24,5,
+U20505,36,,Data Analyst,Gemini,Personal,Daily,,9,29-10-2024
+U20506,55,USA,Manager,Gemini,Professional,Monthly,36,9,09-10-2025
+U20507,35,Canada,Data Analyst,Perplexity,Professional,Daily,40,10,03-11-2023
+U20508,35,USA,Developer,ChatGPT,Personal,Monthly,167,7,04-08-2024
+U20509,22,India,Developer,ChatGPT,Personal,Daily,117,9,24-10-2023
+U20510,43,India,Student,Gemini,,Daily,150,2,31-03-2023
+U20511,47,Australia,Designer,Claude,Professional,Daily,18,9,16-11-2025
+U20512,29,,Data Analyst,Gemini,Professional,Monthly,127,8,29-05-2025
+U20513,55,USA,Student,ChatGPT,Personal,Monthly,86,4,01-11-2025
+U20514,49,India,Data Analyst,Perplexity,,Daily,128,5,13-10-2023
+U20515,21,Australia,Developer,ChatGPT,Professional,,80,8,
+U20516,48,,Developer,Gemini,Academic,Daily,12,2,29-10-2025
+U20517,31,,Manager,Perplexity,Academic,Daily,20,1,02-02-2023
+U20518,23,Canada,Student,ChatGPT,Personal,Monthly,34,9,15-04-2024
+U20519,57,,Designer,Gemini,Professional,Monthly,22,3,24-06-2023
+U20520,18,Australia,Manager,ChatGPT,Professional,Monthly,137,1,05-03-2023
+U20521,33,UK,Manager,Perplexity,Professional,Weekly,164,9,27-03-2023
+U20522,54,USA,Manager,Claude,Academic,Monthly,57,9,30-09-2023
+U20523,31,Canada,,Claude,Personal,Weekly,167,9,08-01-2025
+U20524,50,Germany,Designer,ChatGPT,Personal,Daily,187,6,03-08-2023
+U20525,50,Australia,Designer,ChatGPT,Professional,Monthly,56,,10-02-2025
+U20526,29,India,Manager,Perplexity,Academic,Monthly,131,10,
+U20527,19,Canada,Student,,Personal,Daily,154,5,14-04-2023
+U20528,50,Australia,Manager,Claude,Personal,Monthly,80,7,
+U20529,57,Canada,,Perplexity,Personal,Monthly,5,3,24-12-2025
+U20530,24,Australia,Developer,,Personal,Weekly,187,5,15-05-2024
+U20531,21,Canada,Data Analyst,Perplexity,Professional,,25,10,29-09-2025
+U20532,56,Australia,Developer,Claude,Professional,Weekly,154,10,24-06-2024
+U20533,48,Australia,Developer,ChatGPT,Academic,Weekly,18,3,07-01-2023
+U20534,22,Canada,,Claude,Personal,Weekly,141,9,24-07-2025
+,45,Canada,Student,Gemini,Academic,Monthly,88,4,24-05-2023
+U20536,58,Germany,Developer,Gemini,Personal,,84,1,27-10-2025
+U20537,,USA,Data Analyst,Claude,Personal,Monthly,120,1,08-07-2023
+U20538,44,UK,Developer,ChatGPT,Personal,Daily,22,3,13-12-2025
+U20539,59,Canada,Data Analyst,Perplexity,Personal,Daily,86,8,16-05-2023
+U20540,44,USA,Data Analyst,Claude,Personal,Daily,,6,28-08-2025
+U20541,45,Germany,Data Analyst,Claude,Personal,Weekly,171,4,31-05-2024
+U20542,43,Germany,Designer,Gemini,Professional,Daily,67,6,02-06-2023
+U20543,20,Germany,Manager,Gemini,Professional,,90,,27-06-2024
+U20544,39,UK,Designer,Claude,Personal,,170,2,25-04-2024
+U20545,38,Germany,Developer,ChatGPT,Academic,Weekly,,3,25-02-2024
+U20546,28,India,Developer,Claude,Academic,Daily,133,2,17-04-2024
+,51,Canada,,,Professional,Weekly,112,8,31-07-2025
+U20548,55,Germany,Data Analyst,Perplexity,Personal,Weekly,17,4,08-10-2025
+U20549,36,India,Data Analyst,Perplexity,Personal,Weekly,8,10,22-02-2025
+U20550,35,UK,Student,Claude,Academic,Daily,162,4,07-06-2023
+U20551,35,UK,Manager,Perplexity,Professional,Weekly,27,2,08-09-2025
+U20552,52,India,Data Analyst,Perplexity,Academic,Weekly,17,8,11-08-2024
+U20553,26,UK,Data Analyst,Perplexity,Personal,Weekly,19,10,06-04-2023
+U20554,31,UK,Developer,ChatGPT,Academic,Weekly,63,3,11-02-2024
+U20555,23,India,Data Analyst,Claude,Personal,,94,6,
+U20556,40,Canada,Data Analyst,Perplexity,Professional,Monthly,197,4,29-10-2023
+U20557,58,Australia,,Gemini,Professional,Weekly,172,8,10-11-2024
+,36,UK,Student,ChatGPT,Professional,Weekly,62,5,04-06-2024
+U20559,19,USA,Student,ChatGPT,Professional,Monthly,79,8,
+U20560,50,Germany,Developer,Perplexity,Professional,Monthly,119,2,01-10-2023
+U20561,,UK,,Perplexity,Personal,Weekly,131,6,26-01-2023
+,22,USA,Manager,ChatGPT,Academic,Monthly,178,10,14-09-2025
+U20563,47,USA,Manager,Gemini,Personal,Monthly,77,1,05-05-2023
+U20564,30,Germany,Developer,ChatGPT,Academic,,8,6,21-09-2025
+U20565,54,Australia,Student,Perplexity,Personal,Monthly,66,9,04-07-2024
+U20566,18,USA,Data Analyst,ChatGPT,Academic,Weekly,23,5,23-07-2023
+U20567,55,USA,Designer,Gemini,Professional,Daily,73,3,21-03-2024
+U20568,20,Australia,Student,Gemini,Professional,Weekly,162,,29-09-2025
+U20569,39,Australia,,Gemini,Professional,Weekly,52,2,18-08-2024
+U20570,40,Canada,Student,,Professional,Monthly,46,4,23-11-2025
+U20571,27,,Student,Claude,Personal,Monthly,134,3,07-08-2024
+U20572,48,India,Designer,Claude,Personal,Daily,69,9,09-08-2025
+U20573,40,UK,Data Analyst,ChatGPT,Academic,Daily,144,8,12-08-2025
+U20574,41,UK,,Claude,Professional,Monthly,198,2,13-08-2025
+U20575,28,UK,Manager,Gemini,Personal,,162,6,31-08-2023
+U20576,26,Australia,Data Analyst,Claude,Academic,Weekly,74,6,13-02-2024
+U20577,,Canada,Student,ChatGPT,Academic,Daily,11,,30-09-2024
+U20578,57,Germany,Designer,Gemini,Professional,Monthly,,9,25-06-2023
+U20579,21,UK,Manager,Perplexity,Personal,Daily,83,2,26-08-2025
+U20580,25,Germany,Student,Claude,Professional,Weekly,58,3,05-02-2023
+U20581,34,USA,Developer,Claude,Academic,Weekly,38,4,16-08-2024
+U20582,24,India,Data Analyst,Claude,Academic,Weekly,144,3,28-07-2025
+U20583,25,Australia,Developer,Gemini,Personal,Daily,48,2,06-06-2023
+U20584,31,India,Manager,Gemini,Personal,Weekly,80,1,03-11-2025
+U20585,34,USA,Manager,Perplexity,Personal,Daily,128,10,09-07-2025
+U20586,20,UK,Student,ChatGPT,Academic,Weekly,85,10,04-07-2024
+U20587,,USA,Manager,Claude,Professional,Monthly,193,2,03-03-2025
+U20588,22,Germany,Developer,Gemini,Professional,Weekly,139,3,05-03-2024
+U20589,20,Germany,Student,Perplexity,Professional,Monthly,131,9,07-03-2024
+,47,USA,Student,Gemini,Personal,Daily,114,9,02-06-2023
+U20591,55,UK,Designer,ChatGPT,Personal,Monthly,61,8,04-07-2023
+U20592,31,USA,,Gemini,Personal,Monthly,77,10,18-10-2023
+U20593,42,UK,Designer,Perplexity,Personal,Daily,64,5,09-12-2025
+U20594,18,,Designer,Perplexity,Personal,Monthly,131,5,20-06-2024
+U20595,39,,Student,Gemini,Professional,Monthly,53,,06-01-2025
+U20596,53,Canada,Developer,Claude,Professional,Weekly,153,2,29-09-2023
+U20597,44,India,Data Analyst,Perplexity,Professional,Monthly,196,8,07-11-2025
+U20598,47,UK,Data Analyst,Claude,Academic,Daily,192,9,26-07-2024
+,33,UK,Developer,Claude,Professional,Monthly,60,8,19-08-2023
+U20600,22,Germany,Data Analyst,Perplexity,Personal,Monthly,197,3,17-01-2025
+U20601,39,India,Manager,Perplexity,,Daily,136,5,18-04-2024
+U20602,45,Canada,Data Analyst,ChatGPT,Academic,Weekly,40,2,16-10-2025
+U20603,28,Australia,Manager,Claude,Professional,Weekly,18,1,22-09-2025
+U20604,45,India,Manager,Gemini,Personal,,,7,18-03-2025
+U20605,18,India,Manager,Perplexity,Personal,Monthly,120,9,20-02-2023
+,39,UK,Student,Claude,Personal,Monthly,59,7,22-11-2023
+U20607,43,India,Data Analyst,Gemini,Personal,Daily,90,1,08-01-2023
+U20608,21,,Manager,Perplexity,Personal,Weekly,74,2,03-10-2025
+U20609,23,India,Designer,Perplexity,Personal,Weekly,94,5,12-07-2025
+U20610,18,USA,Data Analyst,Perplexity,Personal,Monthly,186,8,10-04-2025
+U20611,35,India,Manager,ChatGPT,Personal,Monthly,176,10,10-09-2024
+U20612,28,Canada,Developer,Perplexity,Professional,Monthly,,4,
+U20613,,Australia,Manager,Claude,,Monthly,107,3,02-05-2025
+U20614,41,UK,Developer,ChatGPT,Personal,Monthly,191,3,05-12-2024
+U20615,57,Germany,Student,Perplexity,Academic,Monthly,,8,09-02-2025
+U20616,20,Germany,Developer,ChatGPT,Personal,Weekly,113,8,09-10-2024
+U20617,37,Canada,Data Analyst,Claude,,Daily,189,4,05-09-2023
+U20618,40,Canada,Student,Perplexity,Academic,Daily,68,1,09-11-2024
+,30,Canada,Student,ChatGPT,Personal,Weekly,,6,04-01-2023
+U20620,42,USA,Data Analyst,Gemini,Professional,Daily,172,8,26-10-2024
+U20621,20,Canada,Data Analyst,Claude,Professional,Daily,84,7,23-11-2024
+U20622,25,USA,Manager,ChatGPT,Academic,Monthly,34,7,
+U20623,46,Canada,Manager,Gemini,Professional,Daily,111,10,03-09-2023
+U20624,55,USA,Designer,Gemini,Academic,Daily,45,9,05-02-2024
+U20625,25,Germany,Developer,ChatGPT,Professional,Monthly,49,3,25-01-2023
+U20626,59,Germany,Designer,ChatGPT,Personal,Monthly,179,9,16-08-2024
+U20627,53,India,Developer,Perplexity,Professional,Monthly,38,9,02-06-2024
+U20628,50,Australia,Student,Gemini,Personal,Monthly,29,2,01-02-2025
+U20629,43,India,Student,Gemini,Personal,Monthly,55,9,14-05-2023
+U20630,59,Australia,Manager,Perplexity,Personal,Weekly,153,1,15-03-2025
+U20631,38,Australia,Manager,ChatGPT,Professional,Daily,90,1,10-03-2025
+U20632,23,UK,Developer,Perplexity,Professional,Monthly,93,2,06-06-2023
+,,UK,Data Analyst,Perplexity,Personal,Monthly,68,1,08-01-2025
+U20634,33,Canada,Designer,Gemini,Personal,Monthly,97,4,26-05-2025
+U20635,58,,Manager,ChatGPT,Personal,Weekly,125,7,17-07-2024
+U20636,22,Germany,Designer,Gemini,Personal,Daily,172,9,09-04-2023
+,45,Australia,Designer,Gemini,Academic,Monthly,5,6,28-07-2024
+U20638,26,USA,Manager,Gemini,Academic,Monthly,132,5,28-07-2023
+U20639,19,Australia,Designer,Claude,Personal,Daily,81,3,16-04-2023
+U20640,38,Germany,Data Analyst,Claude,Professional,Weekly,53,5,
+U20641,,UK,Student,ChatGPT,Professional,Daily,66,7,01-11-2023
+U20642,31,India,Student,Gemini,Academic,Monthly,120,2,25-05-2024
+U20643,26,UK,Student,ChatGPT,Professional,Daily,6,2,28-06-2024
+U20644,39,USA,Student,Perplexity,,Monthly,107,10,
+U20645,29,Australia,Data Analyst,Gemini,Professional,Daily,26,10,12-11-2025
+U20646,18,USA,Manager,Gemini,Personal,Monthly,189,5,08-10-2024
+U20647,28,India,Designer,Perplexity,Academic,Weekly,15,5,24-01-2024
+U20648,59,USA,Data Analyst,Perplexity,Professional,Daily,34,7,03-02-2025
+U20649,51,Canada,Data Analyst,Perplexity,Professional,Daily,,1,26-05-2025
+U20650,45,Australia,Manager,ChatGPT,Professional,Monthly,23,9,01-03-2023
+U20651,49,USA,Manager,,Personal,Daily,102,,30-03-2025
+U20652,29,USA,Student,Perplexity,Personal,Weekly,77,4,21-02-2024
+U20653,49,UK,Data Analyst,Gemini,Personal,Monthly,169,2,15-06-2023
+U20654,54,Australia,Manager,Perplexity,Personal,Weekly,147,,12-04-2023
+U20655,51,USA,Student,Claude,Academic,Daily,198,2,21-04-2025
+U20656,27,India,Developer,Perplexity,Professional,Daily,152,3,12-07-2025
+U20657,47,India,Student,,Personal,Daily,30,5,11-10-2023
+,32,Canada,Designer,Claude,,Monthly,17,9,09-08-2024
+U20659,20,USA,Student,Claude,Academic,Monthly,17,4,21-09-2025
+U20660,27,UK,Designer,Perplexity,Personal,Weekly,35,9,11-04-2023
+U20661,29,UK,Designer,Gemini,,Monthly,141,8,
+U20662,19,USA,Data Analyst,ChatGPT,Academic,Weekly,184,10,16-12-2023
+U20663,52,UK,Designer,Gemini,Academic,Monthly,9,10,25-08-2025
+,35,India,Developer,Gemini,,Monthly,83,,29-04-2025
+U20665,23,Australia,Manager,Perplexity,Professional,Daily,21,4,04-12-2024
+U20666,,UK,Manager,Perplexity,Academic,Monthly,164,4,31-07-2024
+U20667,49,UK,Developer,ChatGPT,Personal,Weekly,25,8,01-09-2024
+U20668,32,Canada,Developer,Gemini,Academic,Daily,51,10,07-06-2024
+U20669,35,Canada,Student,ChatGPT,Academic,Daily,189,1,16-06-2024
+U20670,40,Germany,Developer,Perplexity,Academic,Monthly,83,6,11-04-2025
+U20671,34,India,Designer,ChatGPT,Personal,Monthly,54,7,03-05-2024
+U20672,23,India,Developer,Gemini,Personal,Daily,98,6,08-09-2024
+U20673,57,Australia,Data Analyst,Perplexity,Academic,Weekly,132,6,16-09-2025
+,38,UK,Developer,Gemini,Personal,Daily,35,7,18-03-2025
+U20675,20,Australia,Manager,,Academic,Weekly,132,2,03-09-2023
+U20676,40,India,Developer,ChatGPT,Personal,Weekly,118,1,09-12-2023
+U20677,22,India,Student,ChatGPT,Academic,Weekly,182,6,28-11-2023
+U20678,51,Australia,Developer,Claude,Academic,Weekly,37,4,03-06-2023
+U20679,57,Australia,Designer,Gemini,Academic,Daily,94,3,01-03-2024
+U20680,,UK,Designer,Claude,Personal,Monthly,193,10,22-10-2025
+U20681,42,Australia,Designer,Gemini,Academic,Monthly,176,9,15-10-2025
+U20682,28,Germany,Developer,ChatGPT,Professional,Monthly,,1,
+U20683,34,Australia,Developer,ChatGPT,Personal,,,2,16-07-2025
+U20684,59,UK,Data Analyst,ChatGPT,Personal,,76,1,
+U20685,50,Canada,Manager,ChatGPT,Personal,,173,9,10-07-2025
+U20686,37,Australia,Student,Claude,Academic,Daily,143,5,25-05-2025
+U20687,36,Canada,Student,Gemini,,Daily,52,8,13-10-2023
+U20688,36,Australia,Developer,Gemini,Academic,Monthly,119,6,
+U20689,18,UK,Data Analyst,,Personal,,78,6,14-05-2024
+U20690,30,Australia,,Claude,Professional,Weekly,82,9,05-07-2023
+U20691,39,USA,Data Analyst,Claude,Professional,Daily,199,1,24-12-2023
+,34,USA,Developer,Gemini,Academic,Monthly,64,5,
+U20693,45,Canada,Student,Gemini,Academic,Daily,81,4,06-07-2023
+U20694,36,Germany,Data Analyst,Claude,Academic,Daily,23,5,15-10-2024
+U20695,33,Germany,Data Analyst,Perplexity,Academic,Weekly,165,,04-05-2024
+U20696,46,Australia,Developer,,Professional,Monthly,145,10,24-01-2025
+U20697,,India,Student,Claude,Personal,Monthly,65,4,13-06-2024
+U20698,28,USA,Manager,ChatGPT,Academic,Weekly,63,10,18-02-2024
+U20699,43,USA,Manager,Perplexity,Professional,Monthly,182,1,11-02-2023
+U20700,18,UK,Designer,,Personal,Weekly,82,,25-04-2025
+U20701,42,USA,Student,Gemini,Personal,Weekly,154,5,23-02-2025
+U20702,50,India,Data Analyst,Gemini,Academic,Monthly,17,7,27-04-2025
+U20703,57,USA,Developer,Perplexity,Professional,Weekly,176,3,09-12-2025
+U20704,32,Canada,Designer,Perplexity,Academic,Monthly,106,8,06-03-2024
+U20705,55,Australia,Manager,ChatGPT,Academic,Weekly,155,9,10-02-2025
+U20706,57,Germany,Student,Perplexity,Academic,Weekly,164,,07-07-2024
+U20707,32,Germany,Developer,Gemini,Academic,Daily,148,8,23-11-2024
+U20708,45,Canada,Data Analyst,Gemini,Professional,Monthly,,2,08-05-2023
+U20709,20,Canada,,ChatGPT,Personal,Daily,90,4,17-10-2025
+U20710,35,Germany,Data Analyst,Perplexity,Professional,Weekly,27,3,
+U20711,19,India,Designer,Perplexity,Personal,Daily,161,10,07-01-2025
+U20712,20,USA,Manager,Claude,Academic,Weekly,181,10,15-09-2023
+U20713,48,Canada,Data Analyst,Claude,Personal,Monthly,28,7,27-10-2025
+U20714,,UK,Designer,ChatGPT,Academic,Weekly,128,3,19-12-2025
+U20715,41,Canada,Developer,Claude,,Weekly,63,4,18-03-2024
+U20716,22,USA,Manager,Perplexity,Personal,Monthly,180,10,09-07-2023
+U20717,54,USA,Student,Gemini,Personal,Weekly,190,6,09-07-2024
+U20718,48,UK,Data Analyst,Perplexity,Personal,Daily,10,2,23-05-2024
+U20719,34,Germany,,Perplexity,Academic,,122,2,26-02-2025
+U20720,23,India,Developer,Claude,Professional,Weekly,33,3,29-03-2025
+U20721,57,UK,Manager,Gemini,Academic,Monthly,147,2,02-07-2025
+U20722,19,UK,Developer,Claude,Academic,Weekly,44,8,03-06-2025
+U20723,44,India,Manager,ChatGPT,Personal,Weekly,132,2,01-10-2024
+U20724,50,Canada,Data Analyst,Gemini,Personal,Weekly,191,4,14-02-2023
+U20725,31,Germany,Data Analyst,Perplexity,Professional,,94,3,18-09-2023
+U20726,29,Germany,,Gemini,,Weekly,105,7,08-03-2023
+U20727,57,Canada,Data Analyst,Gemini,Professional,Weekly,47,10,20-05-2025
+U20728,29,USA,Student,ChatGPT,Personal,Monthly,78,2,27-08-2025
+U20729,51,UK,,Perplexity,Academic,Weekly,,8,30-09-2025
+U20730,55,Canada,Manager,,Academic,Monthly,65,4,01-01-2023
+U20731,42,Germany,Manager,ChatGPT,Professional,Weekly,107,5,30-05-2023
+U20732,44,,Designer,Claude,Academic,Monthly,45,8,12-03-2025
+U20733,38,Canada,Manager,Gemini,Personal,Monthly,59,8,17-12-2025
+U20734,,USA,Manager,,Academic,Daily,173,6,16-08-2025
+U20735,56,Canada,Designer,Gemini,Personal,Monthly,,7,08-07-2025
+U20736,46,Germany,Data Analyst,Claude,Academic,Monthly,188,5,23-05-2024
+U20737,36,Canada,Data Analyst,Perplexity,Academic,Weekly,55,6,12-08-2023
+U20738,19,Canada,Student,Claude,Personal,Daily,33,2,03-04-2024
+,28,UK,Designer,Perplexity,Professional,Weekly,101,3,13-11-2023
+U20740,28,USA,Data Analyst,Perplexity,Professional,Daily,90,7,08-11-2023
+U20741,58,USA,Developer,ChatGPT,Academic,Daily,198,10,05-12-2025
+U20742,20,,Designer,Gemini,Professional,Daily,102,5,12-08-2023
+U20743,,India,Developer,ChatGPT,Personal,Weekly,43,2,25-07-2025
+U20744,57,UK,Developer,ChatGPT,Professional,Daily,,2,24-06-2023
+U20745,49,India,Data Analyst,Gemini,Professional,Monthly,162,5,22-03-2023
+U20746,33,Germany,Designer,ChatGPT,Professional,Monthly,30,9,03-01-2023
+U20747,24,UK,Developer,Gemini,Academic,Monthly,153,6,15-09-2023
+U20748,38,Canada,Developer,Claude,Personal,Daily,56,4,21-04-2024
+U20749,40,Australia,Developer,Perplexity,,,,2,18-03-2023
+U20750,26,USA,Designer,Gemini,Personal,Monthly,31,10,14-09-2024
+U20751,35,Australia,Developer,ChatGPT,Personal,Monthly,64,,20-09-2023
+U20752,49,Australia,Developer,ChatGPT,,Daily,98,5,30-05-2024
+U20753,25,Canada,Developer,Claude,Professional,Monthly,25,10,17-12-2025
+U20754,27,Germany,Developer,Gemini,Personal,Daily,69,2,
+U20755,45,Canada,Data Analyst,Perplexity,Professional,Weekly,44,1,18-08-2023
+U20756,55,India,Developer,Perplexity,Professional,Daily,19,1,23-07-2023
+U20757,49,UK,Designer,Perplexity,Professional,Daily,79,6,
+U20758,26,UK,Data Analyst,Claude,Professional,Monthly,121,7,
+U20759,,Australia,Manager,Gemini,Academic,Daily,160,8,10-12-2025
+U20760,18,Germany,Developer,Gemini,Professional,Monthly,160,10,28-01-2024
+U20761,49,USA,Designer,Gemini,Personal,Weekly,126,10,05-03-2025
+U20762,41,UK,Manager,Claude,Personal,Daily,131,,18-06-2024
+U20763,50,UK,Data Analyst,ChatGPT,Personal,Weekly,60,5,02-04-2024
+U20764,25,Australia,,ChatGPT,Professional,Monthly,181,1,03-01-2023
+U20765,18,India,Developer,Perplexity,Professional,Weekly,12,9,22-01-2023
+U20766,48,India,Manager,Perplexity,Professional,Monthly,,2,09-09-2024
+U20767,45,Canada,Data Analyst,Gemini,Personal,Weekly,12,1,01-08-2025
+U20768,53,UK,Designer,Claude,Personal,Monthly,60,2,
+U20769,38,Australia,Manager,Claude,Personal,Daily,140,1,09-10-2024
+U20770,18,India,Designer,Perplexity,Professional,Daily,130,4,11-05-2024
+U20771,58,Australia,Data Analyst,ChatGPT,Professional,Weekly,151,4,31-08-2025
+U20772,20,Germany,Designer,Gemini,Professional,Weekly,180,,13-12-2025
+U20773,24,USA,,ChatGPT,Professional,Monthly,126,7,25-04-2024
+U20774,52,India,Developer,ChatGPT,Academic,Monthly,90,,20-05-2024
+U20775,31,India,Designer,,Academic,Daily,130,9,01-03-2023
+U20776,46,USA,Designer,Perplexity,Professional,Weekly,143,4,23-04-2025
+U20777,22,Australia,Student,ChatGPT,Personal,Monthly,197,7,21-09-2024
+U20778,38,Australia,,Gemini,Academic,Daily,,3,24-04-2023
+U20779,35,India,,Claude,Academic,Monthly,5,3,14-02-2023
+U20780,57,,Manager,Claude,Professional,Monthly,120,9,02-02-2024
+U20781,40,Australia,Data Analyst,Gemini,Professional,Daily,77,8,17-10-2025
+U20782,36,UK,Manager,Claude,Personal,Weekly,119,10,10-05-2025
+U20783,49,India,Developer,ChatGPT,Academic,Daily,34,8,16-06-2023
+U20784,41,Australia,Data Analyst,Claude,Professional,Monthly,28,10,10-06-2024
+U20785,32,UK,Manager,Gemini,Academic,Daily,65,9,11-04-2024
+U20786,34,USA,Designer,,Professional,Daily,193,4,19-05-2025
+U20787,35,UK,Manager,Gemini,Academic,Daily,154,4,28-01-2025
+U20788,25,,Manager,Claude,Personal,Daily,135,6,09-04-2024
+U20789,25,Canada,Manager,ChatGPT,Professional,Monthly,33,7,06-10-2025
+U20790,53,India,Manager,Claude,Professional,Weekly,161,10,11-03-2023
+U20791,18,India,Data Analyst,Gemini,Professional,Monthly,36,,23-11-2024
+U20792,39,Australia,Student,ChatGPT,Personal,Daily,34,,11-05-2025
+U20793,47,Germany,Data Analyst,Gemini,Professional,,151,8,
+U20794,,UK,Developer,Perplexity,Professional,Daily,139,9,22-03-2025
+U20795,27,,Designer,Gemini,Professional,Daily,12,6,10-02-2024
+U20796,27,USA,Student,,Personal,Daily,157,7,14-01-2023
+U20797,19,UK,Manager,Perplexity,Professional,Weekly,144,3,21-08-2024
+U20798,38,India,Student,Perplexity,Professional,,171,10,30-10-2025
+U20799,34,Australia,Student,Gemini,Personal,Weekly,121,8,19-05-2023
+U20800,33,,Developer,Perplexity,Academic,Monthly,88,2,25-02-2024
+U20801,44,USA,Student,,,Monthly,134,10,12-10-2025
+U20802,53,Germany,Data Analyst,Perplexity,Academic,Weekly,38,10,15-02-2024
+U20803,20,Canada,Manager,Gemini,Academic,Monthly,85,9,30-09-2024
+U20804,37,USA,Designer,Perplexity,Professional,Weekly,91,3,02-02-2024
+U20805,23,Australia,Student,Claude,Professional,Monthly,176,4,17-04-2024
+U20806,31,Germany,,ChatGPT,Personal,Daily,143,3,10-08-2025
+,20,India,Student,ChatGPT,,Monthly,95,,29-03-2024
+U20808,50,Canada,Student,Claude,Professional,Weekly,46,8,26-06-2024
+U20809,58,USA,Designer,ChatGPT,Professional,Monthly,,7,27-08-2024
+U20810,56,India,Data Analyst,Claude,Personal,Monthly,32,6,12-08-2023
+U20811,49,Germany,,Claude,Academic,Weekly,12,8,12-10-2025
+U20812,29,Germany,Student,Perplexity,Academic,Weekly,,2,19-01-2024
+U20813,40,USA,Manager,,Professional,Weekly,52,5,02-04-2024
+U20814,18,UK,Developer,Gemini,Personal,Daily,107,1,20-09-2025
+U20815,39,India,Manager,ChatGPT,Professional,Monthly,67,4,04-05-2025
+U20816,19,Australia,Designer,ChatGPT,Academic,Daily,56,3,26-04-2023
+U20817,32,Australia,Designer,Claude,Professional,Daily,51,9,27-10-2023
+U20818,36,UK,Data Analyst,Perplexity,Professional,Daily,120,9,16-03-2025
+U20819,53,UK,Data Analyst,Gemini,Academic,Weekly,90,3,22-04-2023
+U20820,28,USA,Manager,Claude,Personal,Monthly,63,3,12-03-2024
+U20821,52,USA,Manager,ChatGPT,Professional,Daily,45,9,18-02-2023
+U20822,24,Germany,Manager,ChatGPT,Professional,Daily,55,1,18-10-2023
+U20823,28,Australia,Student,,Professional,Monthly,83,8,
+U20824,44,Australia,Manager,Gemini,Personal,Weekly,172,9,17-04-2023
+U20825,32,UK,Data Analyst,Gemini,Professional,Weekly,80,4,04-05-2023
+U20826,25,Canada,Student,ChatGPT,Professional,Daily,9,3,13-01-2024
+U20827,47,Australia,Data Analyst,Perplexity,Academic,Monthly,175,9,16-03-2025
+U20828,48,Canada,Designer,Perplexity,Professional,Monthly,47,5,09-07-2025
+U20829,42,Australia,Data Analyst,ChatGPT,Professional,Daily,83,10,05-10-2024
+U20830,26,Germany,Developer,,Academic,Daily,158,5,20-08-2023
+U20831,43,UK,Student,Gemini,Academic,Monthly,161,2,12-06-2023
+U20832,49,UK,Student,Perplexity,Personal,Daily,118,9,06-12-2023
+U20833,59,Australia,Manager,Perplexity,Academic,Monthly,75,1,
+U20834,42,UK,Data Analyst,Perplexity,Personal,Daily,134,2,26-01-2024
+U20835,32,Germany,Student,,Academic,Daily,192,6,15-01-2024
+U20836,53,Canada,Student,ChatGPT,Personal,Weekly,190,1,10-12-2025
+U20837,33,Australia,Student,Perplexity,Professional,Weekly,176,9,15-08-2025
+U20838,28,Canada,Designer,Perplexity,Academic,Weekly,174,1,07-03-2023
+U20839,51,Canada,Student,Perplexity,Academic,Monthly,167,1,30-09-2024
+U20840,28,,Student,Claude,Professional,Monthly,170,1,14-02-2025
+U20841,45,Australia,Data Analyst,Gemini,Personal,Daily,174,10,04-02-2025
+U20842,47,UK,Designer,Gemini,Academic,Monthly,170,9,10-11-2024
+,49,India,Data Analyst,,Academic,Monthly,10,1,25-06-2025
+U20844,26,India,Manager,Perplexity,Academic,Daily,167,4,13-12-2023
+U20845,26,UK,Developer,Perplexity,Academic,Monthly,158,3,12-08-2023
+U20846,41,Canada,Data Analyst,Claude,Professional,Monthly,158,5,06-01-2023
+U20847,54,India,Data Analyst,Gemini,Professional,Weekly,183,8,10-06-2023
+U20848,34,India,Developer,Claude,Professional,Monthly,83,9,27-07-2024
+U20849,23,USA,Data Analyst,ChatGPT,Academic,Daily,150,9,15-06-2023
+U20850,49,Germany,Data Analyst,Claude,Professional,Daily,75,5,20-12-2024
+U20851,30,Canada,Student,Gemini,Academic,Daily,167,5,10-05-2025
+U20852,37,USA,Student,Perplexity,Professional,Weekly,176,6,11-09-2023
+U20853,21,India,Manager,Perplexity,Professional,Daily,42,6,29-02-2024
+U20854,30,,Manager,Perplexity,,Weekly,5,1,17-02-2025
+U20855,56,UK,Data Analyst,Perplexity,Personal,Weekly,174,,31-12-2024
+U20856,30,USA,Designer,ChatGPT,Professional,Daily,33,8,
+U20857,52,Germany,Student,Gemini,Academic,Weekly,164,,04-06-2025
+U20858,23,,Manager,Claude,Academic,Daily,32,10,29-06-2023
+U20859,34,USA,Developer,Perplexity,Personal,Daily,119,6,11-04-2023
+U20860,53,USA,Student,ChatGPT,Personal,Daily,108,7,27-08-2025
+U20861,22,USA,Data Analyst,Perplexity,Professional,Daily,21,2,05-02-2024
+U20862,44,Germany,Developer,ChatGPT,Professional,Monthly,52,7,02-02-2025
+U20863,35,,Student,Gemini,Professional,Weekly,155,10,03-07-2025
+U20864,58,Australia,Manager,ChatGPT,Academic,Daily,28,1,31-01-2024
+U20865,39,UK,Data Analyst,ChatGPT,Personal,Weekly,122,9,24-10-2024
+U20866,22,India,Designer,ChatGPT,Academic,Weekly,170,7,15-01-2025
+U20867,36,UK,Developer,Claude,Personal,Weekly,14,6,29-08-2025
+U20868,51,Australia,Manager,Perplexity,Personal,,146,10,04-03-2023
+U20869,21,,Data Analyst,,Professional,Weekly,131,6,21-04-2025
+U20870,32,UK,Manager,Claude,Academic,Weekly,189,6,22-05-2024
+U20871,21,USA,Developer,Gemini,Academic,Weekly,116,7,08-04-2025
+U20872,24,Canada,Designer,Gemini,Academic,Weekly,193,8,25-03-2023
+U20873,40,Australia,Developer,ChatGPT,Personal,Daily,,,
+U20874,47,India,Developer,Claude,Personal,Weekly,158,7,
+U20875,25,USA,Data Analyst,Gemini,Academic,Daily,,7,08-08-2025
+U20876,19,Australia,Student,ChatGPT,Personal,Daily,139,3,09-05-2023
+U20877,31,USA,Developer,Perplexity,,,159,8,07-05-2023
+U20878,37,Germany,Student,ChatGPT,Professional,Monthly,85,6,10-06-2024
+U20879,56,Canada,Data Analyst,Claude,Academic,Monthly,196,8,04-02-2024
+U20880,22,Australia,Designer,Claude,Professional,Monthly,168,5,09-05-2023
+U20881,34,UK,Designer,Claude,Personal,Weekly,85,2,25-11-2024
+U20882,54,Australia,Data Analyst,,Academic,Daily,108,4,13-01-2025
+U20883,29,India,Manager,ChatGPT,Professional,Daily,162,5,11-07-2024
+U20884,37,,Designer,Gemini,Personal,Monthly,23,2,17-11-2024
+,26,India,Designer,Gemini,Professional,Monthly,48,,31-03-2023
+U20886,52,Australia,Manager,Claude,Professional,Monthly,34,6,20-06-2024
+U20887,33,India,Designer,ChatGPT,Personal,Monthly,56,5,10-10-2024
+U20888,58,Germany,Data Analyst,ChatGPT,Academic,Monthly,77,9,18-07-2024
+U20889,44,USA,Data Analyst,ChatGPT,Academic,Daily,26,8,01-09-2024
+U20890,21,USA,Manager,Claude,Personal,,193,9,08-01-2023
+U20891,43,Germany,Student,,Academic,Daily,20,5,
+U20892,46,India,Manager,Claude,Professional,Daily,5,8,19-02-2023
+U20893,20,USA,Data Analyst,Gemini,Personal,,127,9,23-04-2024
+U20894,51,Germany,Designer,Claude,Professional,Weekly,180,1,08-08-2023
+U20895,59,Canada,Manager,Perplexity,Academic,Monthly,130,3,31-08-2025
+U20896,48,UK,Developer,Gemini,Professional,Monthly,,7,11-08-2025
+U20897,40,Australia,Student,ChatGPT,Personal,Daily,196,3,02-03-2025
+U20898,43,India,Student,Gemini,Professional,Weekly,170,6,29-05-2024
+U20899,59,Australia,Designer,ChatGPT,Personal,Monthly,150,10,30-05-2025
+U20900,40,India,Designer,Gemini,Professional,Monthly,9,4,07-10-2025
+U20901,25,USA,Manager,Gemini,Personal,Monthly,180,3,29-09-2023
+U20902,42,Germany,Designer,Gemini,Academic,Weekly,198,4,13-10-2025
+,49,UK,Data Analyst,ChatGPT,Personal,Monthly,131,1,10-01-2024
+U20904,28,UK,Designer,Claude,Professional,Weekly,33,8,18-01-2023
+U20905,33,UK,Student,Claude,,Weekly,67,6,13-09-2024
+U20906,49,USA,Designer,Claude,Personal,Weekly,149,7,06-11-2023
+U20907,43,Canada,Designer,ChatGPT,Professional,Weekly,52,1,28-04-2024
+U20908,40,UK,Manager,ChatGPT,Personal,Weekly,63,1,02-11-2024
+U20909,54,Canada,Student,Gemini,Personal,Monthly,46,10,16-10-2024
+U20910,40,Germany,Manager,Gemini,Professional,Daily,186,4,01-08-2025
+U20911,49,USA,Data Analyst,Perplexity,Professional,Weekly,32,2,11-01-2025
+U20912,48,USA,Student,Perplexity,,Daily,159,2,11-06-2023
+U20913,,Canada,Developer,ChatGPT,Personal,Daily,121,6,14-11-2025
+U20914,23,Canada,Data Analyst,ChatGPT,Academic,Monthly,33,6,09-02-2024
+U20915,46,USA,Data Analyst,Gemini,Professional,Daily,31,10,13-03-2025
+U20916,54,Germany,Manager,,Professional,Daily,109,5,24-11-2023
+U20917,33,India,Student,Claude,Professional,Weekly,138,9,21-05-2024
+U20918,34,India,Manager,Perplexity,Academic,Daily,129,1,15-04-2025
+U20919,39,Australia,Developer,Gemini,Professional,Weekly,189,2,13-05-2023
+,20,UK,Data Analyst,Gemini,Professional,Monthly,176,,11-03-2023
+U20921,39,Canada,Student,Claude,Academic,Weekly,172,5,13-09-2025
+U20922,47,UK,Data Analyst,Gemini,Personal,Monthly,23,8,29-10-2024
+U20923,22,UK,Manager,Claude,Academic,Daily,121,10,26-11-2023
+U20924,39,India,Developer,Gemini,Academic,Daily,41,4,23-05-2025
+U20925,25,Canada,Designer,ChatGPT,Academic,Monthly,151,4,04-08-2023
+U20926,38,Germany,Manager,Gemini,Professional,Daily,149,1,28-05-2023
+U20927,38,Canada,Developer,Gemini,Academic,Daily,35,4,
+U20928,38,Australia,Manager,Perplexity,Personal,Weekly,124,7,22-06-2023
+U20929,32,India,Designer,,Personal,Daily,22,2,02-03-2024
+U20930,20,India,Designer,Gemini,Professional,Daily,155,6,17-07-2023
+U20931,26,USA,Designer,Gemini,,Daily,150,2,12-05-2025
+U20932,25,UK,Data Analyst,,Academic,,79,10,17-10-2025
+U20933,40,UK,Developer,Perplexity,Personal,Daily,97,6,04-07-2025
+U20934,56,Germany,Manager,Gemini,Academic,Monthly,178,7,21-12-2023
+U20935,31,USA,Developer,Claude,Personal,Monthly,61,7,24-04-2024
+U20936,31,Canada,Manager,Gemini,Professional,Daily,60,,30-09-2023
+U20937,42,Canada,Data Analyst,Gemini,Academic,Monthly,115,3,03-05-2025
+U20938,32,USA,Student,Claude,Personal,,174,,01-08-2025
+U20939,34,Canada,,ChatGPT,Professional,Weekly,41,1,26-04-2024
+U20940,24,USA,Student,ChatGPT,Personal,Monthly,67,9,06-09-2023
+U20941,46,Canada,Developer,Perplexity,Personal,Daily,96,1,24-08-2024
+U20942,56,USA,Manager,Gemini,Academic,Weekly,36,9,24-08-2024
+U20943,22,UK,Manager,ChatGPT,Academic,Monthly,31,5,26-07-2024
+U20944,57,USA,Developer,Gemini,Professional,Daily,19,2,02-07-2024
+U20945,21,UK,Data Analyst,ChatGPT,Professional,Weekly,153,10,02-02-2025
+U20946,37,USA,Designer,Claude,Academic,Daily,156,9,04-06-2024
+U20947,29,Germany,Developer,ChatGPT,Personal,Daily,83,2,17-06-2024
+,48,UK,Data Analyst,Gemini,Personal,Daily,24,10,12-02-2024
+U20949,54,Australia,Developer,Claude,,Weekly,178,2,18-06-2025
+U20950,34,India,Designer,,Professional,Weekly,32,2,21-05-2024
+U20951,20,UK,Manager,Gemini,Academic,Monthly,95,9,16-01-2024
+U20952,28,USA,Manager,Perplexity,Academic,Weekly,193,9,17-05-2024
+U20953,26,India,Designer,Claude,Personal,Weekly,49,8,27-04-2024
+U20954,58,Germany,Manager,Perplexity,Academic,Monthly,22,8,11-11-2023
+U20955,20,,Data Analyst,Gemini,Academic,Weekly,193,3,30-07-2024
+U20956,49,India,Data Analyst,Gemini,Personal,Daily,29,10,21-01-2024
+,23,USA,Student,Gemini,Personal,Weekly,32,1,30-10-2024
+U20958,,Canada,Data Analyst,Gemini,Professional,Daily,100,2,13-05-2023
+U20959,26,Australia,Designer,,Academic,Monthly,6,1,22-03-2025
+U20960,50,USA,Student,Gemini,Personal,Monthly,65,9,30-05-2024
+U20961,57,Australia,Manager,Perplexity,Academic,Weekly,194,5,18-05-2024
+U20962,37,UK,Student,Claude,Academic,Monthly,12,3,05-11-2025
+U20963,57,India,Developer,Perplexity,,Daily,197,4,13-12-2025
+U20964,42,Australia,Developer,Claude,Academic,Weekly,148,7,18-04-2024
+U20965,55,USA,Manager,Claude,Academic,Weekly,197,10,25-07-2023
+U20966,39,UK,Data Analyst,Perplexity,Professional,Weekly,113,4,08-08-2025
+U20967,51,UK,Student,Perplexity,Personal,Daily,64,3,17-03-2023
+U20968,47,Australia,Manager,Perplexity,Professional,Weekly,7,5,29-07-2023
+U20969,28,USA,Designer,Claude,Personal,Monthly,180,9,10-01-2023
+U20970,37,Australia,Student,Perplexity,Academic,Monthly,85,4,30-08-2025
+U20971,43,USA,Manager,ChatGPT,Personal,Monthly,51,9,18-04-2024
+U20972,39,UK,Developer,ChatGPT,Academic,Weekly,60,6,07-07-2025
+U20973,45,India,Developer,Claude,Professional,Daily,62,3,04-02-2025
+U20974,38,Australia,Student,Perplexity,Professional,Daily,153,5,24-03-2023
+U20975,41,India,Data Analyst,,Professional,Weekly,96,6,
+U20976,21,UK,Student,Claude,,Monthly,185,6,21-04-2024
+U20977,44,Canada,Developer,Perplexity,Academic,Daily,99,6,02-09-2023
+,,Canada,Student,Claude,Professional,Monthly,77,3,
+U20979,40,Germany,Data Analyst,Gemini,Professional,Daily,80,2,24-01-2024
+U20980,56,USA,Student,Gemini,Personal,Daily,90,9,02-02-2024
+U20981,47,USA,Manager,Perplexity,Personal,Weekly,58,10,03-06-2023
+U20982,44,Canada,Designer,Perplexity,Personal,Daily,23,4,01-02-2025
+U20983,48,USA,Data Analyst,Gemini,Academic,Weekly,68,9,15-11-2025
+U20984,39,Germany,Manager,ChatGPT,Professional,Daily,106,4,31-12-2023
+U20985,27,UK,Developer,ChatGPT,Academic,Daily,79,,08-07-2025
+U20986,45,Germany,Manager,Claude,Professional,Daily,77,9,16-06-2024
+U20987,20,Australia,Data Analyst,ChatGPT,Professional,Daily,184,,13-01-2023
+U20988,57,USA,Manager,Perplexity,Professional,Weekly,99,3,05-08-2023
+U20989,41,India,,Claude,Personal,Monthly,86,6,17-12-2024
+U20990,29,India,Student,Gemini,Academic,Monthly,20,10,21-03-2024
+U20991,53,Australia,Developer,Gemini,Academic,Monthly,56,2,18-03-2023
+U20992,36,Australia,Designer,Claude,Personal,Weekly,108,10,25-01-2025
+U20993,49,USA,Student,Perplexity,Personal,Weekly,24,2,27-11-2024
+U20994,50,India,Manager,ChatGPT,Professional,Weekly,51,7,17-10-2023
+U20995,33,Canada,Manager,Gemini,Personal,Monthly,187,,01-04-2023
+U20996,54,UK,Data Analyst,Gemini,Professional,Monthly,50,2,22-02-2024
+U20997,48,UK,Student,Perplexity,Academic,Monthly,111,10,06-06-2024
+U20998,33,India,Manager,ChatGPT,Professional,,169,6,20-03-2023
+U20999,33,India,Data Analyst,ChatGPT,Academic,Monthly,52,10,21-02-2024
