@@ -21,6 +21,7 @@ Satisfaction analysis
 The project helps organizations and researchers understand how AI technologies are being used globally.
 
 🎯 Objectives
+
 Analyze AI adoption trends from 2023–2025
 Identify the most popular AI tools
 Study user engagement and satisfaction
@@ -50,6 +51,7 @@ Satisfaction Score
 Usage Count
 
 📊 Dashboard Pages
+
 Overview Dashboard
 Contains:
 KPI Cards
@@ -64,6 +66,7 @@ ChatGPT has the highest usage share
 Students and developers are the most active users
 
 📌 Features
+
 ✅ Interactive Power BI Dashboard
 ✅ Dynamic Filters & Slicers
 ✅ User Engagement Analysis
@@ -73,6 +76,7 @@ Students and developers are the most active users
 ✅ Profession-based Analytics
 
 🚀 Future Enhancements
+
 Real-time data integration
 Machine learning forecasting
 Cloud database support
@@ -80,11 +84,13 @@ Mobile dashboard optimization
 AI recommendation engine
 
 📷 Dashboard Preview
+
 Overview Dashboard
 User & Engagement Dashboard
 Advanced Insights Dashboard
 
 📚 References
+
 Microsoft Power BI Documentation
 DAX Documentation
 Business Intelligence Concepts
